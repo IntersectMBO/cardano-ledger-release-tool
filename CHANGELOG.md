@@ -2,6 +2,10 @@
 
 Version history for `cardano-ledger-release-tool`
 
+## 0.6.0.0
+
+* Add the `changelogs check-versions` subcommand
+
 ## 0.5.2.1
 
 * Make the list of supported nix systems explicit, and drop `x86_64-darwin`
